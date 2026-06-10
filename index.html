@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Controle de Sanidade Corporativa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="titulo-painel">
+        <h1>SISTEMA DE MONITORAMENTO DE PACIÊNCIA</h1>
+        <p>Status atual do sistema: Crítico (Shift das 08h às 18h)</p>
+    </div>
+
+    <div class="vitrine">
+
+        <div class="heroi principal">
+            <img src="baixados.webp" alt="Atendente Irritado">
+            <span class="status-label">Bateria Mental: 2%</span>
+            <h2>O Atendente Irritado</h2>
+            <p>Apenas um trabalhador tentando bater o ponto às 18h00 sem perder a linha. Mestre na arte de respirar fundo e sorrir enquanto tudo desmorona.</p>
+            
+            <div class="info-extra" id="info-atendente">
+                <strong>[Relatório de Danos]:</strong> Já gastou 40 minutos do turno simulando que o sistema travou só para encarar a parede em silêncio.
+            </div>
+            
+            <button class="btn-poderes" onclick="revelarInfo('info-atendente')">Sorrir Forçado</button>
+        </div>
+
+        <div class="heroi">
+            <img src="OIP.webp" alt="O Gerente">
+            <span class="status-label">Dreno de Sanidade: +45%</span>
+            <h2>O Gerente "Invisível"</h2>
+            <p>Some nos momentos de pico e caos na loja. Reaparece magicamente assim que a fila zera para cobrar que as prateleiras sejam limpas novamente.</p>
+            
+            <div class="info-extra" id="info-gerente">
+                <strong>[Dados Coletados]:</strong> Mandou um e-mail às 17h55 pedindo um relatório urgente "para ontem" enquanto saía para jogar golfe.
+            </div>
+            
+            <button class="btn-poderes" onclick="revelarInfo('info-gerente')">Ouvir Feedback</button>
+        </div>
+
+        <div class="heroi">
+            <img src="OIA.webp" alt="A Esposa Irritada">
+            <span class="status-label">Paciência Esgotada: +50%</span>
+            <h2>A Esposa Irritada</h2>
+            <p>Também trabalhou o dia todo aguentando chefe chato. Não tem mais paciência para ouvir o monólogo de 45 minutos sobre sacolas plásticas e clientes sem noção.</p>
+            
+            <div class="info-extra" id="info-esposa">
+                <strong>[Ultimato]:</strong> Se ele começar a imitar a voz do cliente reclamão de novo hoje, o jantar vai ser miojo cru.
+            </div>
+            
+            <button class="btn-poderes" onclick="revelarInfo('info-esposa')">Dividir Estresse</button>
+        </div>
+
+        <div class="heroi">
+            <img src="OIP2.webp" alt="Cliente de Última Hora">
+            <span class="status-label">Risco de Hora Extra: 99%</span>
+            <h2>O Cliente de Última Hora</h2>
+            <p>Entra no estabelecimento exatamente às 17h59. Caminha calmamente em direção ao balcão fingindo não notar as luzes se apagando e as portas sendo trancadas.</p>
+            
+            <div class="info-extra" id="info-cliente">
+                <strong>[Ocorrência]:</strong> Ele não quer apenas tirar uma dúvida rápida; ele veio resolver um problema complexo que vai exigir a presença de toda a equipe até as 19h30.
+            </div>
+            
+            <button class="btn-poderes" onclick="revelarInfo('info-cliente')">Dar Boa Noite</button>
+        </div>
+
+    </div>
+
+    <script>
+        function revelarInfo(id) {
+            const elemento = document.getElementById(id);
+            
+            elemento.classList.toggle('ativo');
+        }
+    </script>
+
+</body>
+</html>
